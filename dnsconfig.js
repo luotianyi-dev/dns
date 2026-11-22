@@ -53,10 +53,8 @@ D("luotianyi.dev", REG_NONE, DnsProvider(DSP_CF_LTY), TTL_DEFAULT,
   DS("dn42", 2664, 13, 2, "ba0e712182e711d4d55c2c759a21457b0c42fa0c17a508813ced137aad662a86"),
 );
 
-
-D("lty.name",              REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL);
-D("v3tianyi.com",          REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL);
-D("luotianyi.us",          REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL);
-D("vc123.xyz",             REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL);
-D("xn--3bt625flzps8a.com", REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL);
-D("lty.ac.cn",             REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL);
+D("v3tianyi.com",          REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL); // 2028-01-23, spaceship, main
+D("lty.name",              REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL); // 2027-02-13, namecheap
+D("luotianyi.us",          REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL); // 2026-11-18, spaceship
+D("vc123.xyz",             REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL); // 2027-04-20, namecheap, deprecated
+D("xn--3bt625flzps8a.com", REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL); // 2027-10-18, namecheap, deprecated
