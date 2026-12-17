@@ -45,6 +45,7 @@ D("luotianyi.dev", REG_NONE, DnsProvider(DSP_CF_LTY), TTL_DEFAULT,
   TXT  ("_dmarc.notification", COMMON_DMARC),
   TXT  ("smtp._domainkey.notification", DKIM_MAILGUN),
 
+  // Web Services - None
   // DN42 (delegation for dn42.luotianyi.dev, zone itself lives in dn42/dns)
   A ("copy.ns.dn42", "23.95.252.138"),
   A ("ilem.ns.dn42", "107.174.242.9"),
@@ -55,6 +56,5 @@ D("luotianyi.dev", REG_NONE, DnsProvider(DSP_CF_LTY), TTL_DEFAULT,
 
 D("v3tianyi.com",          REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL); // 2028-01-23, spaceship, main
 D("lty.name",              REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL); // 2027-02-13, namecheap
-D("luotianyi.us",          REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL); // 2026-11-18, spaceship
 D("vc123.xyz",             REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL); // 2027-04-20, namecheap, deprecated
 D("xn--3bt625flzps8a.com", REG_NONE, DnsProvider(DSP_BUNNY), TTL_DEFAULT, COMMON_TXT, WEBHOST_VERCEL); // 2027-10-18, namecheap, deprecated
